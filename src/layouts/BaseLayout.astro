@@ -25,10 +25,6 @@ const { title = 'Gokul — Software Developer', description = 'Portfolio of Goku
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
       rel="stylesheet"
     />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
-    />
     <script is:inline>
       // Theme detection - run before paint to avoid FOUC
       (function () {
@@ -70,7 +66,7 @@ const { title = 'Gokul — Software Developer', description = 'Portfolio of Goku
       });
     </script>
   </head>
-  <body class="min-h-screen font-sans antialiased" style="background-color: var(--bg); color: var(--text);">
+  <body class="min-h-screen font-sans antialiased bg-background text-foreground">
     <Navbar />
     <main>
       <slot />

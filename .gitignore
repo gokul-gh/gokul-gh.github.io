@@ -5,8 +5,9 @@ node_modules/
 # build
 dist/
 .astro/
+
+# environment variables
 .env
-.astro/
 
 # IDE
 .idea/

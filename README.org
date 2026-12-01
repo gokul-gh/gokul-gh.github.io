@@ -1,0 +1,36 @@
+#+title: Gokul — Personal Portfolio
+
+Modern, static portfolio website built with *Astro* + *Tailwind CSS*.
+
+* Quick start
+
+#+begin_src bash
+npm install
+npm run dev        # local dev server
+npm run build      # production build → dist/
+npm run preview    # preview production build
+#+end_src
+
+* Project structure
+
+#+begin_example
+src/
+├── components/       # Navbar, Hero, ProjectCard, Skills, Contact, Footer
+├── content/projects/ # Markdown project entries
+├── layouts/          # BaseLayout.astro
+├── pages/            # index.astro
+└── styles/           # global.css (Tailwind)
+public/               # static assets (resume PDF, images, project demos)
+#+end_example
+
+* Stack
+
+- [[https://astro.build][Astro]] — static site generator
+- [[https://tailwindcss.com][Tailwind CSS]] — utility-first styling, theme colors driven by CSS variables
+- [[https://github.com/natemoo-re/astro-icon][astro-icon]] — build-time inlined SVG icons (lucide, simple-icons, devicon)
+
+* Notes
+
+- All content lives in ~src/content/projects/*.md~.
+- Resume PDF is served from ~/Gokul-Resume.pdf~.
+- Standalone project demos live under ~public/assets/projects/~.

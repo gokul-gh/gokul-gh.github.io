@@ -4,6 +4,17 @@ export default {
   theme: {
     extend: {
       colors: {
+        // Runtime-theme tokens — values are CSS variables from src/styles/global.css,
+        // so the light/dark toggle works without rebuilding utilities.
+        // Usage: bg-background, text-foreground, text-muted, bg-surface, bg-surface-hover, border-border
+        background: 'var(--bg)',
+        foreground: 'var(--text)',
+        muted: 'var(--text-muted)',
+        surface: {
+          DEFAULT: 'var(--surface)',
+          hover: 'var(--surface-hover)',
+        },
+        border: 'var(--border)',
         primary: {
           50: '#eef2ff',
           100: '#e0e7ff',
@@ -27,18 +38,6 @@ export default {
           700: '#be185d',
           800: '#9d174d',
           900: '#831843',
-        },
-        dark: {
-          50: '#f9fafb',
-          100: '#f3f4f6',
-          200: '#e5e7eb',
-          300: '#d1d5db',
-          400: '#9ca3af',
-          500: '#6b7280',
-          600: '#4b5563',
-          700: '#374151',
-          800: '#1f2937',
-          900: '#111827',
         },
       },
     },

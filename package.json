@@ -12,9 +12,12 @@
   "dependencies": {
     "@astrojs/check": "^0.9.4",
     "@astrojs/tailwind": "^5.1.0",
+    "@iconify-json/devicon": "^1.2.87",
+    "@iconify-json/lucide": "^1.2.163",
+    "@iconify-json/simple-icons": "^1.2.105",
     "astro": "^4.16.12",
+    "astro-icon": "^1.2.0",
     "tailwindcss": "^3.4.14",
     "typescript": "^5.6.3"
-  },
-  "devDependencies": {}
+  }
 }
